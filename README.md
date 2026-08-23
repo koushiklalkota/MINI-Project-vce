@@ -9,7 +9,7 @@ The Travel Route Planner is a web-based application designed to assist users in 
 ✨ Key Features
 	•	Dynamic Search Functionality 
 Integrated with a Wikipedia-based API to fetch and display location details in real time.
-	•	Interactive Map Visualization
+	•	Interactive Map Visualization.
 Implemented using Leaflet.js to provide geographic context and navigation support.
 	•	Crowd Density Heatmap
 Visual representation of congestion levels using heatmap overlays.
